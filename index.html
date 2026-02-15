@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Diyanka — Profile</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Diyanka</h1>
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img class="avatar" src="https://via.placeholder.com/180x180.png?text=D" alt="Diyanka">
+      <div class="hero-content">
+        <h2>Dancer • Volleyball Player</h2>
+        <p>Hi — I’m Diyanka. I love to dance and play volleyball. Welcome to my simple profile page.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Contact</a>
+          <button id="learnMore" class="btn ghost">Learn more</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="card">
+      <h3>About me</h3>
+      <p>I enjoy dancing, training, and team sports. I also enjoy meeting new people and learning choreography.</p>
+    </section>
+
+    <section id="interests" class="grid">
+      <div class="card interest" data-name="Dance">
+        <h4>Dance</h4>
+        <p>Contemporary, Hip-Hop, and social dance — movement is expression.</p>
+      </div>
+      <div class="card interest" data-name="Volleyball">
+        <h4>Volleyball</h4>
+        <p>Indoor and beach volleyball — I love spiking and teamwork.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h3>Contact</h3>
+      <p>Email: <a href="mailto:hi@example.com">hi@example.com</a></p>
+      <p>Find me: <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">&copy; <span id="year"></span> Diyanka</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
